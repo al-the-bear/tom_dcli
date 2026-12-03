@@ -3,6 +3,7 @@ externals:
     path: ../template
     mount: template
     exclude: 
+      - tom_skip.yaml
       - project/full/settings.yaml
       - project/cmd_args/pubspec_overrides.yaml
       - project/find/pubspec_overrides.yaml

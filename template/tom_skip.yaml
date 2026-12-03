@@ -1,0 +1,5 @@
+# Skip marker: the templates `dcli create` copies (template/project/<name>,
+# template/script) are no projects of the workspace; every Tom tool (buildkit,
+# testkit, issuekit, ...) leaves this folder out. `dcli create` copies a single
+# template folder, never this file, and dcli_sdk/tool/dcli/pack.yaml excludes it
+# from the packed resources.

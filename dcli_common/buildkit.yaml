@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../../../../../../../.tom/json-schema/buildkit/buildkit.schema.json
+# buildkit configuration of dcli_common
+
+project_id: DCLCOMMO
